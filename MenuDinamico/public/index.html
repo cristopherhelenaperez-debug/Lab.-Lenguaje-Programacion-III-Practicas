@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prácticas Lab. Programación III</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">🎓 Lab. Programación III</div>
+        <div>
+            <button id="toggle-btn" class="toggle-btn">☰</button>
+            <button id="logout-btn" class="btn-logout">Salir</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="sidebar" id="sidebar">
+            <ul id="dynamic-menu" class="menu-list"></ul>
+        </nav>
+
+        <main class="content">
+            <section id="view-panel" class="card">
+                <h2>Prácticas Realizadas</h2>
+                <p>Selecciona una práctica en el menú dinámico para abrirla.</p>
+            </section>
+
+            <section id="admin-section" class="card" style="margin-top: 20px;">
+                <h3>Agregar Opción al Menú (BD)</h3>
+                <form id="add-menu-form">
+                    <div class="form-group">
+                        <label for="menu-id">ID Único:</label>
+                        <input type="text" id="menu-id" placeholder="Ej: m12" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="menu-nombre">Nombre:</label>
+                        <input type="text" id="menu-nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="menu-icono">Icono:</label>
+                        <input type="text" id="menu-icono" placeholder="📌">
+                    </div>
+                    <div class="form-group">
+                        <label for="menu-enlace">Enlace (URL o #):</label>
+                        <input type="text" id="menu-enlace" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Agregar</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
